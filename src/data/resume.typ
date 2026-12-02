@@ -47,7 +47,7 @@
 #align(center)[
   #text(size: 18pt, weight: "bold")[Christopher Condon]
   #v(0.35em)
-  PhD Candidate · Computational Genomics · Bioinformatics
+  Postdoctoral Scholar · Computational Genomics · Bioinformatics
   #v(0.35em)
   #contacts.join("  |  ")
   #v(0.25em)
@@ -57,16 +57,16 @@
 #section[EDUCATION]
 
 #entry(
-  [PhD Candidate, Biomolecular Engineering & Bioinformatics],
+  [Ph.D., Biomolecular Engineering & Bioinformatics],
   [University of California, Santa Cruz — Corbett-Detig Lab],
-  [Expected 2026],
+  [2021–2026],
 )[
 ]
 
 #entry(
   [M.S., Chemistry],
   [University of California, San Diego — Komives Lab],
-  [2017-2018],
+  [2017–2018],
 )[
 
 ]
@@ -74,7 +74,7 @@
 #entry(
   [B.S., Biochemistry],
   [University of California, San Diego],
-  [2015-2017],
+  [2015–2017],
 )[
 
 ]
@@ -82,28 +82,37 @@
 #section[EXPERIENCE]
 
 #entry(
+  [Postdoctoral Scholar],
+  [Corbett-Detig Lab, UC Santa Cruz],
+  [Oct 2026–Present],
+)[
+  - Leading a massively parallel CRISPR editing (CRISPEY) study in yeast to measure the organismal fitness effects of intron gain across the genome.
+  - Combining statistical modeling, RNA secondary-structure folding, and genomic language models to predict how sequence features govern splicing and fitness.
+]
+
+#entry(
   [Graduate Researcher],
   [Corbett-Detig Lab, UC Santa Cruz],
-  [2021-2026],
+  [2021–2026],
 )[
-  - Developed repoducible computational workflows for bulk pollen sequencing data, integrating variant calling, haplotype phasing and maximum likelihood modeling to identify hybrid genetic incompatibilities in _Arabidopsis_.
+  - Developed reproducible computational workflows for bulk pollen sequencing data, integrating variant calling, haplotype phasing, and maximum likelihood modeling to identify hybrid genetic incompatibilities in _Arabidopsis_.
   - Developed reproducible multi-omic computational pipelines integrating structural variation, transcriptomic, and chromatin profiling data to study population-scale genomic variation in _Micromonas pusilla_.
-  - Developed computational short read and long-read RNA-seq analyses across algal mating-type chromosomes, using statistical modeling and machine learning to identify predictors of dysfunctional mRNA splicing.
-  - Built a computational framework to investigate the fitness effects of massively parallel CRISPR-edited Yeast lineages using amplicon sequencing. 
+  - Developed computational short-read and long-read RNA-seq analyses across algal mating-type chromosomes, using statistical modeling and machine learning to identify predictors of dysfunctional mRNA splicing.
+  - Built a computational framework to investigate the fitness effects of massively parallel CRISPR-edited yeast lineages using amplicon sequencing.
 ]
 
 #entry(
   [Research Associate],
-  [Abbott Laboratories, Carlsbad CA],
-  [2020-2021],
+  [Abbott Laboratories, Carlsbad, CA],
+  [2020–2021],
 )[
   - Supported R&D and product release for ID-NOW and BINAX-NOW COVID-19 rapid molecular tests; contributed to PCR-based assay development for SARS-CoV-2 detection.
 ]
 
 #entry(
   [Research Associate],
-  [Bionano Genomics, La Jolla CA],
-  [2019-2020],
+  [Bionano Genomics, La Jolla, CA],
+  [2019–2020],
 )[
   - Supported development and validation of IVD assays using optical genome mapping to characterize structural variation in contexts such as FSHD and cancer.
 ]
@@ -114,29 +123,27 @@
   columns: (auto, 1fr),
   gutter: 0.8em,
   [#text(weight: "bold")[Bioinformatics]],
-  [Experienced in analysis of short read, RNA-seq, long-read sequencing, and data visualization. Deep expertise in population genomics and RNA-seq using standard bioinformatics tools (bcftools, samtools, GATK) and pangenomic tools (vg, Cactus).],
+  [Experienced in analysis of short-read, RNA-seq, long-read sequencing, and data visualization. Deep expertise in population genomics and RNA-seq using standard bioinformatics tools (bcftools, samtools, GATK) and pangenomic tools (vg, Cactus).],
   [#text(weight: "bold")[Workflow Development]],
-  [Design of scalable, repoducible pipelines using Snakemake. Proficient in Git, package management (Conda, Pixi, uv), containerization (Docker), and cloud computing platforms (GCP, AWS).],
+  [Design of scalable, reproducible pipelines using Snakemake. Proficient in Git, package management (Conda, Pixi, uv), containerization (Docker), and cloud computing platforms (GCP, AWS).],
   [#text(weight: "bold")[Data Science and Machine Learning]],
-  [Experience with numpy, pandas, scikit-learn, PyTorch, and HuggingFace transformers libraries for machine learning analysis of biological sequence data. Experienced in both LLM-assisted programming and agent orchestration (Langchain, LlamaIndex)],
+  [Experience with numpy, pandas, scikit-learn, PyTorch, and HuggingFace transformers libraries for machine learning analysis of biological sequence data. Experienced in both LLM-assisted programming and agent orchestration (LangChain, LlamaIndex).],
   [#text(weight: "bold")[Programming Languages]],
   [Python, Rust, R, Bash/Unix, SQL],
 )
 
-#pagebreak()
-
 #section[AWARDS]
 
 #entry(
-  [Eugene Cota Robles Fellowship],
+  [Eugene Cota-Robles Fellowship],
   [UC Santa Cruz Division of Graduate Studies],
-  [2021-2026],
+  [2021–2026],
 )[]
 
 #section[PUBLICATIONS & MANUSCRIPTS]
 
 #entry(
-  [Splicing deficiency is driven by genomic erosion in non-recombining algal mating type chromosomes],
+  [Splicing deficiency is driven by genomic erosion in non-recombining algal mating-type chromosomes],
   [PLOS Biology],
   [2026],
 )[
@@ -162,7 +169,7 @@
 #entry(
   [Phased nanopore assembly with Shasta and modular graph phasing with GFAse],
   [Genome Research],
-  [2023],
+  [2024],
 )[
   - Ryan Lorig-Roach, Melissa Meredith, Jean Monlong, Miten Jain, Hugh Olsen, Brandy McNulty, David Porubsky, Tessa Montague, Julian Lucas, *Chris Condon*, Jordan Eizenga, Sissel Juul, Sean McKenzie, Sara E Simmonds, Jimin Park, Mobin Asri, Sergey Koren, Evan Eichler, Richard Axel, Bruce Martin, Paolo Carnevali, Karen Miga, Benedict Paten.
 ]

@@ -1,7 +1,7 @@
 import type { SimpleIcon } from 'simple-icons'
 
 type BrandIconProps = {
-  icon: SimpleIcon
+  icon: Pick<SimpleIcon, 'path'>
 }
 
 export function BrandIcon({ icon }: BrandIconProps) {

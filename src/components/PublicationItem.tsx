@@ -8,8 +8,8 @@ export function PublicationItem({ publication }: PublicationItemProps) {
   return (
     <li className="publication-item">
       <h3>{publication.title}</h3>
-      <p className='publication-authors'>{publication.authors}</p>
-      <p className='publication-meta'>
+      <p className="publication-authors">{publication.authors}</p>
+      <p className="publication-meta">
         {publication.journal}, {publication.year}
         {publication.links?.doi && (
           <>
@@ -19,6 +19,9 @@ export function PublicationItem({ publication }: PublicationItemProps) {
           </>
         )}
       </p>
+      {publication.summary && (
+        <p className="publication-summary">{publication.summary}</p>
+      )}
     </li>
   )
 }
