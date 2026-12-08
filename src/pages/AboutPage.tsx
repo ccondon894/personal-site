@@ -32,6 +32,7 @@ export function AboutPage() {
               <BrandIcon icon={siOrcid} />
               ORCID
             </a>
+            <a href={profile.links.resume}>Resume</a>
             <a href={profile.links.cv}>CV</a>
             <a href={profile.links.email}>Email</a>
           </div>

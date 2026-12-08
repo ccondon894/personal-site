@@ -10,6 +10,7 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/chris-condon-20a3421a7/',
     scholar: 'https://scholar.google.com/citations?user=NFpd0PsAAAAJ',
     orcid: 'https://orcid.org/0000-0002-7804-0745',
+    resume: '/resume.pdf',
     cv: '/cv.pdf',
     email: 'mailto:ccondon894@gmail.com',
   },
